@@ -1,0 +1,12 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "extraPaths": ["backend"],
+  "include": ["backend", "tests", "bench", "scripts"],
+  "exclude": ["frontend", "models", "data", ".venv"],
+  "typeCheckingMode": "basic",
+  "reportOptionalMemberAccess": "none",
+  "reportAttributeAccessIssue": "none",
+  "reportArgumentType": "none",
+  "reportCallIssue": "none"
+}
